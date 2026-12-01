@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3a7bd5,100:1e3c72&height=220&section=header&text=Hello%20World%20👋%20I'm%20Liam&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3a7bd5,100:1e3c72&height=220&section=header&text=Hello%20World%20👋&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=24&duration=2800&pause=1200&color=3A7BD5&center=true&vCenter=true&width=620&height=50&lines=%EB%AC%B8%EC%A0%9C%EB%A5%BC+%EC%88%AB%EC%9E%90%EB%A1%9C+%ED%92%80%EC%96%B4%EB%82%B4%EB%8A%94+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EA%B8%88%EC%9C%B5+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%EC%88%98%EC%A7%91%EC%97%90+%EA%B4%80%EC%8B%AC%EC%9D%B4+%EB%A7%8E%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%95%80%ED%85%8C%ED%81%AC+%C2%B7+%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%A4%EC%96%B4+%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4" alt="문제를 숫자로 풀어내는 풀스택 개발자"/>
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=24&duration=2800&pause=1200&color=3A7BD5&center=true&vCenter=true&width=620&height=50&lines=%EA%B8%88%EC%9C%B5+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%EC%88%98%EC%A7%91%EC%97%90+%EA%B4%80%EC%8B%AC%EC%9D%B4+%EB%A7%8E%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%95%80%ED%85%8C%ED%81%AC+%C2%B7+%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%A4%EC%96%B4+%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4" alt="금융 · 데이터 수집에 관심이 많습니다"/>
 
 핀테크 스타트업 · 금융 AI 조직 · 방송 미디어 SI를 거친 **4년 차 풀스택 개발자**입니다.
 
@@ -151,7 +151,7 @@
 </details>
 
 <details>
-<summary><b>🏦 (주)알파브릿지</b> · 에셋플러스자산운용 자회사 &nbsp;<code>2025.03 ~ 2025.06</code></summary>
+<summary><b>🏦 (주)알파브릿지</b> · 핀테크 · 에셋플러스자산운용 자회사 &nbsp;<code>2025.03 ~ 2025.06</code></summary>
 <br/>
 
 **AI 투자 플랫폼 탱고픽 · SK AI 올라 · AI 런닝메이트 운영**
