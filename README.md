@@ -6,17 +6,6 @@
 
 핀테크 스타트업 · 금융 AI 조직 · 방송 미디어 SI를 거친 **4년 차 풀스택 개발자**입니다.
 
-<br/>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="170"><h3>L</h3><b>Late-blooming</b></td>
-    <td align="center" valign="top" width="170"><h3>I</h3><b>Infrastructure</b></td>
-    <td align="center" valign="top" width="170"><h3>A</h3><b>Architect</b></td>
-    <td align="center" valign="top" width="170"><h3>M</h3><b>Masterpiece</b></td>
-  </tr>
-</table>
-
 </div>
 
 <br/>
