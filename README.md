@@ -167,7 +167,7 @@
 ## 🚀 Side Projects
 
 <details>
-<summary><b>📈 finminer</b> · 국내 주식 데이터 수집 · 퀀트 리서치 플랫폼 &nbsp;<code>진행 중</code></summary>
+<summary><b>📈 finminer</b> · 국내 주식 데이터 수집 · 퀀트 리서치 플랫폼 &nbsp;<code>2026.10 ~ 진행 중</code></summary>
 <br/>
 
 **KOSPI · KOSDAQ 전 종목의 시세 · 재무 · 배당 · 공시를 모아 백테스트용 데이터로 쌓는 플랫폼**
@@ -177,6 +177,20 @@
 - **실시간 + 배치** — Redis Streams 작업 큐, WebSocket 실시간 시세, 1분봉 기반 다중 주기 차트
 
 `Kotlin` `Spring Boot` `Python` `MySQL` `Redis` &nbsp;🔒 <sub>비공개</sub>
+
+</details>
+
+<details>
+<summary><b>🧾 auto invoice</b> · 쥴릭파마코리아 창고 청구 업무 자동화 &nbsp;<code>2026.09</code></summary>
+<br/>
+
+**수작업으로 맞추던 창고 엑셀 원장들을 합쳐 거래처 · 프로토콜별 청구 파일을 자동으로 만드는 도구**
+
+- **원장 통합** — 입고 · 출고 · 재고 · 라벨링 엑셀 5종을 읽어 거래처 · 임상 프로토콜 단위로 묶고 시트별 청구 파일 생성
+- **휴먼 에러 검출** — SAP 입고 원장과 WMS 데이터를 번호로 매칭, 매칭 실패 행은 비고에 표시하고 누락 건은 별도 파일로 분리
+- **현업 배포** — PySide6 데스크톱 앱 + Flask 웹 두 가지로 제공, GitHub Actions로 Windows 실행 파일 자동 빌드
+
+`Python` `openpyxl` `PySide6` `Flask` `GitHub Actions` &nbsp;🔒 <sub>비공개</sub>
 
 </details>
 
