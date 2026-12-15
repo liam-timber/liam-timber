@@ -124,7 +124,7 @@
 ## 💼 Experience
 
 <details>
-<summary><b>🎬 방송 미디어 SI</b> · 본사 + CJ ENM 상주 &nbsp;<code>2025.07 ~ 현재</code></summary>
+<summary><b>🎬 (주)제머나이소프트</b> · 방송 미디어 &nbsp;<code>2025.07 ~ 현재</code></summary>
 <br/>
 
 **자사 MAM 솔루션 Proxima의 AI 연동 · 표준 인물 시스템 개발, CJ ENM 방송 콘텐츠 통합 CMS COCOS 개발·운영**
